@@ -1,0 +1,14 @@
+img{
+    height: 700px;
+    width: 900px;
+    display: block;
+    margin: auto;
+    
+}
+h1{
+    text-align: center;
+    color: white;
+}
+body{
+    background-color: black;
+}
